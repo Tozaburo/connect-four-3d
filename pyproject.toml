@@ -1,0 +1,8 @@
+[project]
+name = "connect-four-3d"
+version = "0.1.0"
+description = "A CLI/TUI 4x4x4 connect four game against Codex exec."
+requires-python = ">=3.10"
+
+[project.scripts]
+connect4-3d = "connect_four_3d.cli:main"
